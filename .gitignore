@@ -4,3 +4,15 @@ node_modules/
 .DS_Store
 dist/
 build/
+
+# Certificate files
+*.pem
+ca.pem
+
+# HTML guide files (if any)
+*.html
+!public/*.html
+
+# Temporary files
+*.tmp
+*.temp
